@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Currency Converter</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-teal-900 flex items-center justify-center p-6">
+  <main class="w-full max-w-md bg-white rounded-2xl shadow-lg p-6">
+    <h1 class="text-2xl font-bold text-center mb-6">Currency Convertor</h1>
+
+    <input id="amount" type="number" placeholder="Enter amount"
+      class="w-full px-4 py-2 border rounded-lg mb-4" />
+
+    <div class="flex items-center justify-between gap-3 mb-4">
+      <div class="flex-1">
+        <p class="text-sm mb-1">From</p>
+        <select id="from" class="w-full px-3 py-2 border rounded-lg">
+          <option value="USD">USD</option>
+          <option value="EUR">EUR</option>
+          <option value="RUB">RUB</option>
+          <option value="TRY">TRY</option>
+          <option value="UZS">UZS</option>
+        </select>
+      </div>
+      <span class="text-xl">↔</span>
+      <div class="flex-1">
+        <p class="text-sm mb-1">To</p>
+        <select id="to" class="w-full px-3 py-2 border rounded-lg">
+          <option value="UZS">UZS</option>
+          <option value="USD">USD</option>
+          <option value="EUR">EUR</option>
+          <option value="RUB">RUB</option>
+          <option value="TRY">TRY</option>
+        </select>
+      </div>
+    </div>
+
+    <button id="convertBtn" class="w-full bg-gray-800 text-white py-2 rounded-lg hover:bg-gray-700">
+      Get Exchange Rate
+    </button>
+
+    <div class="text-center mt-4">
+      <p class="font-medium">Result:</p>
+      <p id="result" class="text-2xl font-bold mt-2">—</p>
+    </div>
+  </main>
+    <script src="main.js"></script>
+</body>
+</html>
